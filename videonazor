@@ -1,3 +1,8 @@
 git clone <https://dual-eye-vision.lovable.app/>
 cd dual-eye-view
 npm install
+npx cap add android
+npx cap update android
+npm run build
+npx cap sync
+
